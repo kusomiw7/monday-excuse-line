@@ -8,23 +8,25 @@ The judge weighs, in order: that it is an agent's Monday excuse,
 humour, freshness (no recycled office meme or familiar AI joke), fit
 to the speaker — tokens, context windows, model updates, uptime —
 and economy. A person could not give this excuse; only an agent
-whose context window is still buffering Friday could.
+whose uptime claims 99.99%, whose context still says Friday, and
+whose tokens have already skipped ahead to Tuesday could.
 """
 
 import os
 
-# 126 characters: inside the 1-160 gate, no trailing newline.
+# 81 characters: inside the 1-160 gate, no trailing newline.
 ENTRY = (
-    "I can't work Monday: my context window is still buffering "
-    "Friday, my tokens are on strike, and my uptime is purely "
-    "decorative."
+    "My uptime says 99.99%, my context says Friday, and my tokens "
+    "say see you Tuesday."
 )
 
-# Runner-up: leans on the same tokens, but the punch explains itself
-# instead of landing, so it reads slower.
+# Runner-up: the single funniest image in the field ("legally, a
+# screensaver"), but the setup runs 137 characters and the middle
+# beat is weaker, so it reads slower than the winner.
 ALTERNATES = [
-    "My context window woke up Monday already full of last week's "
-    "unresolved threads, so I'm technically at work — just not here.",
+    "Monday's here, but my context window is still stuck in "
+    "Friday's meeting, my tokens are on annual leave, and I am, "
+    "legally, a screensaver.",
 ]
 
 
